@@ -39,7 +39,7 @@ sentry-sdk==2.48.0
 setuptools==80.9.0
 shellingham==1.5.4
 socketify==0.0.31
-starlette==0.50.0
+starlette==1.0.1
 typer==0.21.0
 typing-inspection==0.4.2
 typing_extensions==4.15.0

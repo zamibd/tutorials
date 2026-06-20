@@ -7,7 +7,7 @@ greenlet==3.0.3
 gunicorn==23.0.0
 isort==5.13.2
 jmespath==1.0.1
-msgpack==1.0.8
+msgpack==1.2.1
 packaging==24.1
 prometheus-summary==0.1.2
 prometheus_client==0.20.0

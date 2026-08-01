@@ -36,7 +36,7 @@ rich==14.2.0
 rich-toolkit==0.17.1
 rignore==0.7.6
 sentry-sdk==2.48.0
-setuptools==80.9.0
+setuptools==83.0.0
 shellingham==1.5.4
 socketify==0.0.31
 starlette==0.50.0

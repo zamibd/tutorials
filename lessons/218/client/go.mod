@@ -7,7 +7,7 @@ require (
 	github.com/aristanetworks/goarista v0.0.0-20241014070143-87963655ea25
 	github.com/google/uuid v1.6.0
 	github.com/prometheus/client_golang v1.20.5
-	github.com/rabbitmq/amqp091-go v1.10.0
+	github.com/rabbitmq/amqp091-go v1.13.0
 	github.com/rabbitmq/rabbitmq-stream-go-client v1.4.10
 	google.golang.org/protobuf v1.34.2
 	gopkg.in/yaml.v2 v2.4.0
